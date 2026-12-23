@@ -3,8 +3,9 @@
 Unchained runs natively on Apple Silicon Macs: the game's code is recompiled for arm64 on your Mac, and it draws with
 the same Vulkan renderer as on Windows and Linux, on Apple's Metal through
 [MoltenVK](https://github.com/KhronosGroup/MoltenVK), which comes inside the app. Checked on a MacBook Air M4 (macOS
-27): the title, a new profile, the whole opening and the first level, and the lobby walking and fighting, at a locked
-60 fps, in a 30-minute session without an error. Intel Macs are not supported.
+27): the title, a new profile, the whole opening and the first level, and the lobby walking and fighting, in a 30-minute
+session without an error. At 3420x2214 the first level ran at 57 fps on average, and its slowest 1% of frames at about
+30, so it isn't a steady 60 fps at that size. Intel Macs are not supported.
 
 ## Installing
 

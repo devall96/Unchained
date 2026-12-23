@@ -9,7 +9,7 @@
 **[⬇ Download Unchained](https://devall96.github.io/Unchained/)** · [All releases](https://github.com/devall96/Unchained/releases) · [Testers wanted](#-testers-wanted) · [Where it's at](#where-its-at) · [What it does](#what-it-does) · [Getting started](#getting-started) · [macOS](#macos) · [Steam Deck](#steam-deck) · [Known issues](#known-issues) · [Roadmap](#roadmap) · [How it was made](#how-it-was-made)
 
 > [!TIP]
-> **New: Unchained runs on Macs.** Apple Silicon Macs (M1 or newer, macOS 14 or newer) get a native build. The game's code is recompiled for Apple Silicon on your Mac, and it draws with the same Vulkan renderer as on PC, on Apple's Metal through MoltenVK. The compiler and MoltenVK come inside the app, so there's nothing else to install. It's been played on a MacBook Air M4 from the first start through the opening and the lobby at 60 fps. Download **`unchained-0.1.4-macos-arm64.zip`** from the [latest release](https://github.com/devall96/Unchained/releases/latest) and see [Getting started on macOS](#macos). Mac testers are very welcome.
+> **New: Unchained runs on Macs.** Apple Silicon Macs (M1 or newer, macOS 14 or newer) get a native build. The game's code is recompiled for Apple Silicon on your Mac, and it draws with the same Vulkan renderer as on PC, on Apple's Metal through MoltenVK. The compiler and MoltenVK come inside the app, so there's nothing else to install. It's been played on a MacBook Air M4 from the first start through the opening and the lobby (57 fps on average at 3420x2214, with drops). Download **`unchained-0.1.4-macos-arm64.zip`** from the [latest release](https://github.com/devall96/Unchained/releases/latest) and see [Getting started on macOS](#macos). Mac testers are very welcome.
 
 > [!CAUTION]
 > **No game files are included, and none ever will be**: not in the code, the releases, the issues or the wiki. Unchained is made to be used with your own, legally obtained copy of *Whiplash* for the original Xbox (USA): its disc image or its extracted files. The game's code is recompiled on your PC, from your copy, the first time you start it. Please don't post disc images, game files, texture dumps or anything taken from them here.
@@ -97,7 +97,7 @@ PC features from [docs/TODO.md](docs/TODO.md) (started items count half; the ful
 | Windows (Vulkan, with Direct3D 12 as the fallback) | ✅ Tested on one AMD PC; players report it on NVIDIA (GTX 1650 Ti to RTX 5090) and Intel HD 620 |
 | Linux (one AppImage, Vulkan) | ✅ Tested on Ubuntu 26.04; reaches the title in Ubuntu 24.04, Fedora and Arch containers |
 | Steam Deck | ❓ Should work, untested |
-| macOS (Apple Silicon, Vulkan through MoltenVK) | ✅ Tested on a MacBook Air M4: first start, the opening and the lobby at 60 fps |
+| macOS (Apple Silicon, Vulkan through MoltenVK) | ✅ Tested on a MacBook Air M4: first start, the opening and the lobby; 57 fps on average at 3420x2214, with drops |
 
 ## What it does
 
