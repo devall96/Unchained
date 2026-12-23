@@ -65,7 +65,7 @@ frame times, lows and hitches).
 
 ## Building
 
-See the README's [Building](README.md#building) section. In short: Visual Studio 2022 with the C++, Clang and CMake
+See the README's [Building](README.md#building-it) section. In short: Visual Studio 2022 with the C++, Clang and CMake
 workloads, your own game files in `assets/`, then `build.bat`. The first build recompiles the game and takes 30 to 90
 minutes.
 

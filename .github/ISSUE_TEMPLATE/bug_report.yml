@@ -18,15 +18,14 @@ body:
           required: true
         - label: I searched the [existing issues](https://github.com/devall96/Unchained/issues?q=is%3Aissue) and this one isn't reported yet.
           required: true
-  - type: dropdown
+  - type: input
     id: version
     attributes:
       label: Unchained version
-      description: Shown on Unchained Configuration's About page and on the first lines of the log.
-      options:
-        - "0.1.0-preview.1 (latest)"
-        - "Built from the test branch"
-        - "An older release (please update and try again first)"
+      description: >-
+        The exact number, as shown on Unchained Configuration's About page and on the first lines of the log.
+        If you built it yourself, add the branch and commit.
+      placeholder: The number on the About page
     validations:
       required: true
   - type: input

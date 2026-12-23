@@ -209,6 +209,7 @@ const app::GameInfo app::kGame = {
     .view_w = 640,                        // the game draws 640x448 of its 640x480 back buffer (viewport c-96/c-95)
     .view_h = 448,
     .expands = true,                      // src/game/widescreen.cpp widens its projection
+    .menu_sheets = true,                  // its menus lie under a sheet of scanlines, the HUD does not
     .target_scale = TargetScale,          // the shadow map at shadow_resolution
     .one_release = true,                  // TODO.md item 8: the one supported Xbox release, others refused
     .skip_texture = SkipTexture,          // character_shadows

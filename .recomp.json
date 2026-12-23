@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Whiplash",
+  "wikidata": "Q7993709",
+  "system": "Xbox",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "files": [
+      { "name": "default.xbe", "sha1": "3ea30323cec5734ddd4d535b5a269786b6900dc4" }
+    ]
+  },
+  "project": "Unchained",
+  "status": "released",
+  "targets": ["Windows", "Linux", "macOS"],
+  "toolchain": "XboxXBERecomp",
+  "maintainers": [{ "name": "devall96", "link": "https://github.com/devall96" }],
+  "launchers": [{ "path": "recomplauncher.json", "format": "RecompLauncher" }],
+  "help": [
+    "Playing past the opening levels",
+    "Testing on a Steam Deck and other handhelds",
+    "Testing on Linux PCs and other Macs"
+  ],
+  "notes": "Early: only the opening levels have been played through so far."
+}
