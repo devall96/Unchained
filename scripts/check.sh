@@ -593,6 +593,9 @@ else
     check "engine test: events reach the longest waiter" engine_test wait_order_test runtime/kernel/objects.cpp
     check "engine test: the size of a window" engine_test window_fit_test
     check "engine test: menus and the HUD on a wide screen" engine_test hud_place_test
+    if [ "$(uname)" = Linux ]; then
+        check "engine test: where old saves under RecompLauncher stay in use" engine_test old_saves_test
+    fi
     if pkg-config --exists sdl3 2>/dev/null; then
         # (words on purpose: pkg-config's flags)
         # shellcheck disable=SC2046

@@ -26,6 +26,8 @@
       "format": "toml",
       "file": [
         { "path": "{install}/settings.toml", "if": "{install}/Unchained.exe" },
+        { "path": "{data}/settings.toml", "if": "{data}/settings.toml" },
+        { "path": "{install}/usr/bin/settings.toml", "if": "{install}/usr/bin/settings.toml" },
         { "path": "{data}/settings.toml" }
       ]
     }
@@ -33,20 +35,28 @@
   "saves": [
     "{install}/hdd/E/UDATA",
     "{install}/settings.toml",
+    "{install}/usr/bin/hdd/E/UDATA",
+    "{install}/usr/bin/settings.toml",
     "{data}/hdd/E/UDATA",
     "{data}/settings.toml"
   ],
   "folders": {
     "data": [
       { "path": "{install}", "if": "{install}/Unchained.exe" },
+      { "path": "{data}", "if": "{data}/settings.toml" },
+      { "path": "{install}/usr/bin", "if": "{install}/usr/bin/settings.toml" },
       { "path": "{data}" }
     ],
     "saves": [
       { "path": "{install}/hdd", "if": "{install}/Unchained.exe" },
+      { "path": "{data}/hdd", "if": "{data}/hdd" },
+      { "path": "{install}/usr/bin/hdd", "if": "{install}/usr/bin/hdd" },
       { "path": "{data}/hdd" }
     ],
     "logs": [
       { "path": "{install}/logs", "if": "{install}/Unchained.exe" },
+      { "path": "{data}/logs", "if": "{data}/logs" },
+      { "path": "{install}/usr/bin/logs", "if": "{install}/usr/bin/logs" },
       { "path": "{data}/logs" }
     ]
   },
