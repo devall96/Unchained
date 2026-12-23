@@ -450,11 +450,13 @@ def versions():
             notchecked("the README and the website still offer %s while the code is %s: right only until %s is "
                        "released" % (old, version, version))
         version = old
+    # The bug form names no version of its own, which would go stale: the player types it, and has to.
     form = read(".github/ISSUE_TEMPLATE/bug_report.yml")
-    latest = re.findall(r'- "?v?([0-9][^\s"]*) \(latest\)', form)
-    if latest != [version]:
-        bad(".github/ISSUE_TEMPLATE/bug_report.yml offers version %s as the latest; it is %s, so nobody can pick "
-            "the version they have" % (" and ".join(latest) or "(none)", version))
+    field = [f for f in re.split(r"(?m)^  - type: ", form) if re.search(r"(?m)^    id: version$", f)]
+    if len(field) != 1 or not field[0].startswith("input") or not re.search(r"(?m)^      required: true$", field[0]):
+        bad(".github/ISSUE_TEMPLATE/bug_report.yml: the version must be one required text field")
+    for number in re.findall(r"\b[0-9]+\.[0-9]+\.[0-9]+[\w.-]*", form):
+        bad(".github/ISSUE_TEMPLATE/bug_report.yml names version %s, which goes stale" % number)
 
 
 def fix_byte():
