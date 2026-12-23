@@ -580,6 +580,28 @@ else
     check "the C++ compiles (syntax and types only)" py compiles "$CXX"
 fi
 
+# The engine's own tests: each prints a line per case and ends with 0 when all passed.
+engine_test() {  # NAME [the engine's sources and flags it needs]
+    name=$1; shift
+    (cd sdk && "$CXX" -std=c++20 -Iruntime -Iruntime/core "tests/$name.cpp" "$@" -o "$TMP/$name" -lpthread) && "$TMP/$name"
+}
+if [ ! -d sdk/tests ] || [ -z "$CXX" ]; then
+    later "the engine's tests in sdk/tests (they need the submodule and a C++ compiler)"
+else
+    check "engine test: a disc read that fails" engine_test disc_read_test runtime/kernel/disc.cpp
+    check "engine test: a sound device that is stuck" engine_test audio_stuck_test
+    check "engine test: events reach the longest waiter" engine_test wait_order_test runtime/kernel/objects.cpp
+    check "engine test: the size of a window" engine_test window_fit_test
+    check "engine test: menus and the HUD on a wide screen" engine_test hud_place_test
+    if pkg-config --exists sdl3 2>/dev/null; then
+        # (words on purpose: pkg-config's flags)
+        # shellcheck disable=SC2046
+        check "engine test: window events beside a controller" engine_test event_queue_test runtime/core/input.cpp $(pkg-config --cflags --libs sdl3)
+    else
+        later "the engine test event_queue_test (it needs SDL3)"
+    fi
+fi
+
 later "build.bat, release.bat and the installer on Windows, and the release workflow's Windows, Linux and macOS builds"
 later "the game itself, installed and played from a real copy on Windows, Linux and Mac (tools/tests/run_tests.py needs Windows and the game)"
 later "frame times (tools/tests/run_suite.py)"
