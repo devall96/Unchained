@@ -34,7 +34,7 @@ rem DLLs, Windows only looks beside the exe it starts
 robocopy "%OUT%\compiler" "%STAGE%\compiler" /e /xd work /njh /njs /nfl /ndl >nul
 if errorlevel 8 (echo Copying the compiler failed & exit /b 1)
 del /q "%STAGE%\compiler\*.dll" 2>nul
-for %%f in (msvcp140 vcruntime140) do copy /y "%VCRUNTIME%\%%f.dll" "%STAGE%\compiler\" >nul
+for %%f in (msvcp140 vcruntime140 vcruntime140_1) do copy /y "%VCRUNTIME%\%%f.dll" "%STAGE%\compiler\" >nul
 for %%f in (msvcp140 vcruntime140 vcruntime140_1) do copy /y "%VCRUNTIME%\%%f.dll" "%STAGE%\" >nul
 copy /y res\splash.png "%STAGE%\" >nul
 robocopy fonts "%STAGE%\fonts" /njh /njs /nfl /ndl >nul
@@ -45,6 +45,9 @@ copy /y README.md "%STAGE%\" >nul
 copy /y LICENSE "%STAGE%\LICENSE.txt" >nul
 copy /y "%SDK%\THIRD_PARTY.txt" "%STAGE%\" >nul
 echo Put your own copy of Whiplash here (its .iso or extracted files), or pick it in Unchained Configuration.> "%STAGE%\assets\README.txt"
+
+rem a DLL missing here fails on a player's PC only, never on this one
+py -3 tools\check_windows_package.py "%STAGE%" || exit /b 1
 
 rem zipped with 7-Zip when it is installed, else with Windows' own tar
 del /q "%NAME%.zip" 2>nul
