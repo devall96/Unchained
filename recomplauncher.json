@@ -35,10 +35,12 @@
   "saves": [
     "{install}/hdd/E/UDATA",
     "{install}/settings.toml",
-    "{install}/usr/bin/hdd/E/UDATA",
-    "{install}/usr/bin/settings.toml",
+    "{local}/Unchained/hdd/E/UDATA",
+    "{local}/Unchained/settings.toml",
     "{data}/hdd/E/UDATA",
     "{data}/settings.toml",
+    "{install}/usr/bin/hdd/E/UDATA",
+    "{install}/usr/bin/settings.toml",
     "{data}/.copied-from-program-folder"
   ],
   "folders": {
