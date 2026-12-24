@@ -9,7 +9,7 @@
 **[⬇ Download Unchained](https://devall96.github.io/Unchained/)** · [All releases](https://github.com/devall96/Unchained/releases) · [Testers wanted](#-testers-wanted) · [Where it's at](#where-its-at) · [What it does](#what-it-does) · [Getting started](#getting-started) · [macOS](#macos) · [Steam Deck](#steam-deck) · [Known issues](#known-issues) · [Roadmap](#roadmap) · [How it was made](#how-it-was-made)
 
 > [!TIP]
-> **New: Unchained runs on Macs.** Apple Silicon Macs (M1 or newer, macOS 14 or newer) get a native build. The game's code is recompiled for Apple Silicon on your Mac, and it draws with the same Vulkan renderer as on PC, on Apple's Metal through MoltenVK. The compiler and MoltenVK come inside the app, so there's nothing else to install. It's been played on a MacBook Air M4 from the first start through the opening and the lobby (57 fps on average at 3420x2214, with drops). Download **`unchained-0.1.4-macos-arm64.zip`** from the [latest release](https://github.com/devall96/Unchained/releases/latest) and see [Getting started on macOS](#macos). Mac testers are very welcome.
+> **New: Unchained runs on Macs.** Apple Silicon Macs (M1 or newer, macOS 14 or newer) get a native build. The game's code is recompiled for Apple Silicon on your Mac, and it draws with the same Vulkan renderer as on PC, on Apple's Metal through MoltenVK. The compiler and MoltenVK come inside the app, so there's nothing else to install. It's been played on a MacBook Air M4 from the first start through the opening and the lobby (57 fps on average at 3420x2214, with drops). Download **`unchained-0.1.5-macos-arm64.zip`** from the [latest release](https://github.com/devall96/Unchained/releases/latest) and see [Getting started on macOS](#macos). Mac testers are very welcome.
 
 > [!CAUTION]
 > **No game files are included, and none ever will be**: not in the code, the releases, the issues or the wiki. Unchained is made to be used with your own, legally obtained copy of *Whiplash* for the original Xbox (USA): its disc image or its extracted files. The game's code is recompiled on your PC, from your copy, the first time you start it. Please don't post disc images, game files, texture dumps or anything taken from them here.
@@ -18,7 +18,7 @@
 > **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and plays every build, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
 
 > [!WARNING]
-> **Early: version 0.1.4.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on one AMD desktop, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
+> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on one AMD desktop, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
 
 > [!NOTE]
 > **Not official.** Unchained is a fan project. It isn't made by, affiliated with or endorsed by Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft, or by the authors of the recompiler it's built on. Please [open an issue here](https://github.com/devall96/Unchained/issues) for Unchained problems.
@@ -72,7 +72,7 @@ The Configuration app, which sets the game up from your own copy and holds every
 
 ## Where it's at
 
-Unchained started on **Sunday 15 November 2026** from the recompiler's game template. Two days later, on 17 November, version 0.1 played the opening levels with sound, saves and controls on Windows and Linux. 0.1.3 (1 December) added RecompLauncher support, kept Linux saves and settings in RecompLauncher's own data folder and made generic controllers work. It's now on **0.1.4** (8 December), which smoothed frame pacing, accepted extract-xiso disc images, and brought a native Mac version for Apple Silicon. The opening levels are still the only part played through, and about two thirds of the PC features on its list are in.
+Unchained started on **Sunday 15 November 2026** from the recompiler's game template. Two days later, on 17 November, version 0.1 played the opening levels with sound, saves and controls on Windows and Linux. 0.1.3 (1 December) added RecompLauncher support, kept Linux saves and settings in RecompLauncher's own data folder and made generic controllers work. 0.1.4 (8 December) smoothed frame pacing, accepted extract-xiso disc images, and brought a native Mac version for Apple Silicon. It's now on **0.1.5**, which fixes two ways loading could stop, most menus on wide screens, and older saves in RecompLauncher on Linux. The opening levels are still the only part played through, and about two thirds of the PC features on its list are in.
 
 PC features from [docs/TODO.md](docs/TODO.md) (started items count half; the full status is in [docs/STATUS.md](docs/STATUS.md)):
 
@@ -171,7 +171,7 @@ Whiplash turned out to be an unusual Xbox game, and the recompiler's runtime cou
 
 **Needs:** Windows 10 or 11 (64-bit) and a graphics card with Vulkan 1.3 or Direct3D 12 (any AMD, NVIDIA or Intel card from the last several years). Nothing else to install: the compiler and the C++ runtime come with Unchained.
 
-1. Download **`Unchained-0.1.4-Windows-x64-Setup.exe`** (50 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest) and run it. It installs for your user only (no admin), to `C:\Unchained` by default; avoid *Program Files*, since Unchained keeps its data beside itself. Prefer no installer? `Unchained-0.1.4-Windows-x64.zip` (74 MB) works the same: extract it to a folder you can write to.
+1. Download **`Unchained-0.1.5-Windows-x64-Setup.exe`** (50 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest) and run it. It installs for your user only (no admin), to `C:\Unchained` by default; avoid *Program Files*, since Unchained keeps its data beside itself. Prefer no installer? `Unchained-0.1.5-Windows-x64.zip` (74 MB) works the same: extract it to a folder you can write to.
 2. **About the Windows warning:** Unchained isn't code-signed yet, so SmartScreen may say *"Windows protected your PC"*. Click **More info → Run anyway**.
 3. Start **Unchained** (it opens the Configuration app the first time). On **GAME FILES**, choose your disc image or game folder. It checks the release, copies the files and builds the game's code once, with its progress on the same page.
 4. Press **PLAY**. From then on, Unchained starts straight into the game.
@@ -180,7 +180,7 @@ Whiplash turned out to be an unusual Xbox game, and the recompiler's runtime cou
 
 **Needs:** a 64-bit distro from about 2022 on (glibc 2.35 or newer: Ubuntu 22.04, Debian 12, Fedora 36, SteamOS 3 and later) and a **Vulkan 1.3 driver** (Mesa for AMD and Intel, or NVIDIA's own driver). The compiler is inside the AppImage, so there's nothing else to install.
 
-1. Download **`Unchained-0.1.4-Linux-x86_64.AppImage`** (150 MB, one file with everything inside) from the [latest release](https://github.com/devall96/Unchained/releases/latest).
+1. Download **`Unchained-0.1.5-Linux-x86_64.AppImage`** (150 MB, one file with everything inside) from the [latest release](https://github.com/devall96/Unchained/releases/latest).
 2. Make it executable (right-click → Properties → *Allow executing file as program*, or `chmod +x Unchained-*.AppImage`) and run it. It adds **Unchained** and **Unchained Configuration** to your applications menu.
 3. Choose your disc image or game folder in the Configuration app, then press **PLAY**, as on Windows.
 
@@ -190,7 +190,7 @@ If your system has no FUSE, run it with `APPIMAGE_EXTRACT_AND_RUN=1`. Without a 
 
 **Needs:** a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. Nothing else to install: the compiler and the Vulkan driver (MoltenVK) come inside the app.
 
-1. Download **`unchained-0.1.4-macos-arm64.zip`** (56 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest), open it and move **Unchained.app** to Applications.
+1. Download **`unchained-0.1.5-macos-arm64.zip`** (56 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest), open it and move **Unchained.app** to Applications.
 2. **About the Mac warning:** Unchained isn't signed with an Apple developer account, so the first time macOS won't open it. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
 3. Choose your disc image or game folder in the Configuration app, then press **PLAY**, as on Windows. Hold **Option** while opening Unchained to get the Configuration app again.
 
