@@ -33,11 +33,13 @@ Thanks to the players who reported problems through RecompLauncher, and to those
 - **No sound with a PS5 controller plugged in by USB:** the system may have made the controller its sound output. Choose your speakers or headphones in the system's sound menu.
 - **If the disc image can't be read for more than about 10 seconds, the game still stops with its disc message.** That happens when its drive is unplugged or another program (a backup, a sync program, a virus scan) keeps it locked. Close the game, make sure the image is there and free, and start again from your last save.
 - **If the disk is full, a save can fail without the game saying so.** The log has a line about it.
-- As before: some of the partner's spoken lines don't play yet, the lab's wall-lamp beams flicker at some distances, only the opening levels have been played through, and the frame cap stays at 60 by default. On Direct3D 12, particle effects are still built the first time they appear. A full playthrough by hand, from start to finish, is planned for after the holidays, by devall96 and a few other testers.
+- As before: some of the partner's spoken lines don't play yet, the lab's wall-lamp beams flicker at some distances, only the opening levels have been played through, and the frame cap stays at 60 by default. On Direct3D 12, particle effects are still built the first time they appear.
 
 > [!NOTE]
 > **It's been tested, but if you run into any issues, please [report them](https://github.com/devall96/Unchained/issues) and I'll look into it.**
 >
-> I'm very crunched for time right now with the holidays and dental work, but I'm still here maintaining all I can! The recomp scene changes and evolves so fast, and I'm just one person doing my best to keep up lol
+> **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. Between the holidays and dental work, the playing part has just had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish.
+>
+> I'm still here maintaining all I can! The recomp scene changes and evolves so fast, and I'm just one person doing my best to keep up lol
 
 *Unchained is a fan project, not affiliated with Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft. Made with AI: written by Claude (Anthropic) through Claude Code, directed and played by devall96.*
