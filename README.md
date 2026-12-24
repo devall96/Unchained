@@ -15,12 +15,12 @@
 > **No game files are included, and none ever will be**: not in the code, the releases, the issues or the wiki. Unchained is made to be used with your own, legally obtained copy of *Whiplash* for the original Xbox (USA): its disc image or its extracted files. The game's code is recompiled on your PC, from your copy, the first time you start it. Please don't post disc images, game files, texture dumps or anything taken from them here.
 
 > [!IMPORTANT]
-> **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and plays every build, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
+> **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it, plays it and tests it, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
 
 > [!WARNING]
 > **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too, where devall96 has played by hand on a Mac for about 20 minutes (not necessarily this version); the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on AMD desktops, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
 >
-> **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. I play every build, but between the holidays and dental work, playing it all the way through has had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)
+> **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. I do play it, but between the holidays and dental work, playing it all the way through has had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)
 
 > [!NOTE]
 > **Not official.** Unchained is a fan project. It isn't made by, affiliated with or endorsed by Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft, or by the authors of the recompiler it's built on. Please [open an issue here](https://github.com/devall96/Unchained/issues) for Unchained problems.
@@ -301,7 +301,7 @@ It started with a question in early November: could *Whiplash* get a proper PC p
 
 In numbers: about 120 commits in Unchained and 65 in its runtime, about 15,000 lines added to the runtime (the push buffer interpreter, the fixes and the Vulkan renderer) and about 5,000 in Unchained's own code, plus about 140 functions named by hand.
 
-**Testing** is done the way players see it: every build is played on screen, and frames can be captured from the renderer itself and compared against reference footage of the original. Performance is judged by frame times (1% lows, hitches, pacing), not by an average alone. The automated tests can replay scripted and recorded play sessions on Windows (Vulkan and Direct3D 12) and on Linux (Vulkan). Not every release gets every test on every system.
+**Testing** is done the way players see it: every release is run on screen, and frames can be captured from the renderer itself and compared against reference footage of the original. Performance is judged by frame times (1% lows, hitches, pacing), not by an average alone. The automated tests can replay scripted and recorded play sessions on Windows (Vulkan and Direct3D 12) and on Linux (Vulkan). Not every release gets every test on every system.
 
 The bar for features comes from the projects I contribute to: what a good PC recomp release should have, applied to an original Xbox game from 2003.
 
@@ -325,7 +325,7 @@ The game's code is never in this repository: the build recompiles your own `defa
 
 ## Who did what
 
-- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and playing every build, with a recorded play session that the automated tests still replay.
+- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and playing and testing it, with a recorded play session that the automated tests still replay.
 - **Claude** (Anthropic), through Claude Code: Unchained's code, the push buffer interpreter and the other runtime changes, the Vulkan renderer and the Linux port, the tests, the Configuration app and its art, and the documentation.
 
 ## Credits
