@@ -73,5 +73,5 @@ attack = ["F", "Mouse1"]
 |---|---|---|
 | `audio_output` | `0` | `0` automatic, then stereo, surround, mono |
 | `save_folder` | `""` | Where the console's hard disk (your saves) lives; empty is `hdd` beside the exe |
-| `save_backups` | `5` | Copies of your saves made at each start in `save backups\`, the newest kept; `0` none |
+| `save_backups` | `5` | Copies of your saves made at each start in `save backups\`, the newest kept; `0` none. Windows only so far: on Linux and macOS no copies are made yet |
 | `save_profile` | `""` | A named set of saves in `profiles\<name>`; empty is the main one |

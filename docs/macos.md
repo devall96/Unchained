@@ -46,6 +46,8 @@ Nothing is ever written into the app itself, so it can be replaced by a new vers
   variable refresh; **Off** is unsynced (it tears).
 - **The first time a new material or effect shows up** it may hitch for a moment while Metal compiles it; it's kept
   in the cache, and later starts are smooth.
+- **The automatic save backups don't work yet.** Please copy `hdd` (and `profiles`, if you use save profiles) from the
+  data folder yourself now and then, with the game closed.
 - **Points and sprites** are drawn without geometry shaders (Metal has none), by the vertex shader.
 - **The renderer** is always Vulkan (Direct3D 12 is Windows only).
 - **Keys:** the same as on the other systems; prompts name the Mac's keys (Return, Del, Opt).

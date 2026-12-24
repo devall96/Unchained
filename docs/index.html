@@ -318,7 +318,7 @@
     </div></div></div>
     <div class="frame dim"><div class="tab">Early: 0.1.5</div><div class="box"><div class="in">
       <h3>The opening levels play. The rest is unexplored.</h3>
-      <p>The training lab and the lobby around it have been played through on Windows and Linux, and devall96 has played by hand on a Mac for about 20 minutes (not necessarily this version). Later levels haven't been played on Unchained yet. Saves are backed up at every start, but keep a copy of any you care about.</p>
+      <p>The training lab and the lobby around it have been played through on Windows and Linux, and devall96 has played by hand on a Mac for about 20 minutes (not necessarily this version). Later levels haven't been played on Unchained yet. On Windows, saves are backed up at every start; on Linux and macOS that doesn't work yet. Keep a copy of any you care about.</p>
       <p><b>Believe it or not, I made this so I could play it!</b> That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. I do play it, but between the holidays and dental work, playing it all the way through has had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)</p>
     </div></div></div>
     <div class="frame dim"><div class="tab">Not official</div><div class="box"><div class="in">
@@ -361,7 +361,7 @@
         <ul class="ticks">
           <li><b>The whole Xbox game as native code</b>: 25,805 functions, rebuilt on your PC from your copy at the first start, in about 10 to 40 seconds with the bundled compiler.</li>
           <li><b>No emulator.</b> The console's system is stood in for by a runtime made for it, and the game's graphics go straight to Vulkan.</li>
-          <li><b>Saves</b> on a virtual Xbox hard disk, like the console's, backed up every start.</li>
+          <li><b>Saves</b> on a virtual Xbox hard disk, like the console's, backed up every start on Windows.</li>
           <li><b>One supported release</b>, checked at setup, so you never chase a bug from a different disc.</li>
         </ul>
       </div></div></div>
@@ -398,7 +398,7 @@
       <div class="frame"><div class="tab">Controls, saves, extras</div><div class="box"><div class="in">
         <ul class="ticks">
           <li><b>Any controller</b> through SDL3, by button position, with camera speed, inversion and vibration strength.</li>
-          <li><b>Save backups</b> (last 5), <b>save profiles</b> and a movable data folder.</li>
+          <li><b>Save backups</b> on Windows (last 5), <b>save profiles</b> and a movable data folder.</li>
           <li><b>Screenshots (F12)</b>, <b>colour vision filters</b> and a HUD-off switch.</li>
           <li><b>Texture packs</b>: dump, edit or upscale, and your images are drawn instead.</li>
         </ul>
@@ -423,7 +423,7 @@
         <button role="tab" aria-selected="false" data-src="images/config-display.png" data-cap="DISPLAY: window mode, resolution, the wider view for 16:9 and ultrawide, how far the HUD moves to the edges, field of view, VSync and the frame cap.">DISPLAY</button>
         <button role="tab" aria-selected="false" data-src="images/config-graphics.png" data-cap="GRAPHICS: Vulkan or Direct3D 12, render scale, AMD FSR 1, clean menu and HUD edges, sharpening, filtering, shadows, draw distance and colour grading.">GRAPHICS</button>
         <button role="tab" aria-selected="false" data-src="images/config-controls.png" data-cap="CONTROLS: camera speed, inverted axes, vibration strength and the button prompt style.">CONTROLS</button>
-        <button role="tab" aria-selected="false" data-src="images/config-saves.png" data-cap="SOUND &amp; SAVES: sound output, how many save backups to keep, and named save profiles.">SOUND &amp; SAVES</button>
+        <button role="tab" aria-selected="false" data-src="images/config-saves.png" data-cap="SOUND &amp; SAVES: sound output, how many save backups to keep (made on Windows only so far), and named save profiles.">SOUND &amp; SAVES</button>
         <button role="tab" aria-selected="false" data-src="images/config-files.png" data-cap="GAME FILES: choose your disc image or extracted folder. The setup checks it, copies it beside Unchained and builds the game's code once.">GAME FILES</button>
       </div>
       <figure>
@@ -484,6 +484,7 @@
         <li><b>Linux on X11, borderless, with screens of different scale:</b> the picture can be larger than the screen needs.</li>
         <li><b>No sound with a PS5 controller plugged in by USB:</b> the system may have made the controller its sound output. Choose your speakers or headphones in the system's sound menu.</li>
         <li><b>If the disc image can't be read for more than about 10 seconds,</b> the game stops with its disc message, for example when the drive is unplugged or another program keeps the image locked. Close the game, make sure the image is there and free, and start again from your last save.</li>
+        <li><b>Linux and macOS: the automatic save backups don't work yet.</b> Your saves themselves are fine, but please copy the save folder yourself now and then, with the game closed: <code>hdd</code> in <code>~/.local/share/Unchained</code> (Linux) or <code>~/Library/Application Support/Unchained</code> (macOS), and <code>profiles</code> beside it if you use save profiles. Under RecompLauncher they are in the launcher's data folder for the game (<code>recompdata</code>). On Windows the backups work. The Configuration window still promises them on every system. This gets fixed in the next version.</li>
         <li><b>If the disk is full,</b> a save can fail without the game saying so. The log has a line about it.</li>
         <li><b>On Direct3D 12,</b> particle effects are still built the first time they appear.</li>
         <li><b>Not code-signed yet</b>, so Windows may warn about Unchained on the first run, or block it.</li>
@@ -632,7 +633,7 @@
     <details><summary>Why does the first start take a while?</summary><p>That's the game's code being built for your PC, once, with the compiler that comes with Unchained (about 10 to 40 seconds). Later starts go straight into the game. The first time each scene is drawn its shaders are made too; from the second start they're kept.</p></details>
     <details><summary>Some rooms look darker and greener than I remember.</summary><p>That's the original Xbox version's own lighting: the levels ask for it, and Xbox footage shows the same. The PS2 version lights characters more brightly, which is where the brighter memory usually comes from. An optional brighter look is on the roadmap.</p></details>
     <details><summary>Can I play with keyboard and mouse?</summary><p>Not yet. Unchained is played with a controller; full keyboard and mouse play is on the roadmap.</p></details>
-    <details><summary>Where are my saves?</summary><p>On a virtual Xbox hard disk in Unchained's data folder (beside the program on Windows, <code>~/.local/share/Unchained</code> on Linux). Each start copies them to <code>save backups</code> first and keeps the last five.</p></details>
+    <details><summary>Where are my saves?</summary><p>On a virtual Xbox hard disk in Unchained's data folder (beside the program on Windows, <code>~/.local/share/Unchained</code> on Linux, <code>~/Library/Application Support/Unchained</code> on a Mac), in the folder <code>hdd</code>. On Windows, each start copies them to <code>save backups</code> first and keeps the last five. On Linux and macOS that doesn't work yet, so please copy the folder yourself now and then.</p></details>
     <details><summary>Does it go online?</summary><p>No. Unchained has no accounts, no telemetry and no update checks.</p></details>
     <details><summary>Something broke. What do you need?</summary><p>A <a href="https://github.com/devall96/Unchained/issues/new/choose">bug report</a> with your system and GPU, where it happened, a screenshot (F12) and the newest log from the <code>logs</code> folder. For a crash, also the newest file in <code>CrashDumps</code>.</p></details>
   </section>

@@ -49,8 +49,9 @@ when the game is ready, or with the same codes.
 **How do I take a screenshot?** F12 saves the picture as a PNG in `screenshots\`. F10 shows the performance
 overlay.
 
-**Where are my saves?** In `hdd\E\UDATA\45530011` beside the exe (or `save_folder`). Each start backs them up to
-`save backups\`.
+**Where are my saves?** In `hdd\E\UDATA\45530011` beside the exe (or `save_folder`), on Linux in
+`~/.local/share/Unchained/hdd`, on a Mac in `~/Library/Application Support/Unchained/hdd`. On Windows, each start backs
+them up to `save backups\`. On Linux and macOS that doesn't work yet: please copy the folder yourself now and then.
 
 **It crashed.** Please open a bug report with the newest `logs\unchained_NNN.log` and, if there is one, the newest
 file in `CrashDumps\`.
