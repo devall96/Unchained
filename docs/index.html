@@ -284,7 +284,7 @@
       <a class="dl" href="https://github.com/devall96/Unchained/releases/latest/download/unchained-0.1.5-macos-arm64.zip">
         <div class="os">MACOS &nbsp;·&nbsp; APPLE SILICON</div>
         <div class="name">unchained-0.1.5-macos-arm64.zip</div>
-        <div class="meta">56 MB · M1 or newer, macOS 14 or newer</div>
+        <div class="meta">58 MB · M1 or newer, macOS 14 or newer</div>
       </a>
       <a class="dl" href="https://github.com/devall96/Unchained/releases/latest/download/Unchained-0.1.5-Windows-x64.zip">
         <div class="os">WINDOWS &nbsp;·&nbsp; PORTABLE</div>
@@ -316,9 +316,9 @@
       <h3>Written by Claude, directed and tested by a human.</h3>
       <p>Every line of Unchained's code, the tests, the art and this page were written by Claude, Anthropic's AI, through Claude Code. <a href="https://github.com/devall96">devall96</a> came up with it, directs it and tests it, but no human reviews the code line by line. You run it at your own risk.</p>
     </div></div></div>
-    <div class="frame dim"><div class="tab">Early: 0.1</div><div class="box"><div class="in">
+    <div class="frame dim"><div class="tab">Early: 0.1.5</div><div class="box"><div class="in">
       <h3>The opening levels play. The rest is unexplored.</h3>
-      <p>The training lab and the lobby around it have been played through on Windows and Linux, on one PC, and devall96 has played by hand for about 20 minutes on a Mac. Later levels haven't been played on Unchained yet. Saves are backed up at every start, but keep a copy of any you care about.</p>
+      <p>The training lab and the lobby around it have been played through on Windows and Linux, and devall96 has played by hand on a Mac for about 20 minutes (not necessarily this version). Later levels haven't been played on Unchained yet. Saves are backed up at every start, but keep a copy of any you care about.</p>
       <p><b>Believe it or not, I made this so I could play it!</b> That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. Between the holidays and dental work, the playing part has just had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)</p>
     </div></div></div>
     <div class="frame dim"><div class="tab">Not official</div><div class="box"><div class="in">
@@ -468,8 +468,8 @@
 
   <!-- ===================================================== known issues -->
   <section id="issues">
-    <div class="sec-head"><h2 class="word">Known issues</h2><p>WHAT RELEASE 0.1 DOESN'T GET RIGHT YET.</p></div>
-    <div class="frame warn"><div class="tab">Release 0.1</div><div class="box"><div class="in">
+    <div class="sec-head"><h2 class="word">Known issues</h2><p>WHAT RELEASE 0.1.5 DOESN'T GET RIGHT YET.</p></div>
+    <div class="frame warn"><div class="tab">Release 0.1.5</div><div class="box"><div class="in">
       <ul class="ticks">
         <li><b>Spoken dialogue:</b> many of the partner character's lines don't play yet. The main character's voice, the sound effects and the music do. The first sure example is the fire machine scene in the training lab.</li>
         <li><b>Light beams flicker:</b> the beams the lab's wall lamps throw straight up vanish and come back at some distances. What's known so far is in <a href="https://github.com/devall96/Unchained/blob/main/docs/LIGHT_BEAM_FLICKER.md">LIGHT_BEAM_FLICKER.md</a>, for anyone who wants to pick it up.</li>
@@ -481,7 +481,12 @@
         <li><b>The title screen in widescreen</b> shows a white strip at each side, past the edge of its sky.</li>
         <li><b>The very first start</b> compiles shaders as it goes, so the first loading-screen cuts hitch once. From the second start they're gone.</li>
         <li><b>Some rooms are darker and greener than you may remember.</b> That's the original Xbox version's own lighting; the PS2 version lights characters more brightly. An optional brighter look is on the roadmap.</li>
-        <li><b>Not code-signed yet</b>, so Windows SmartScreen warns on the first run.</li>
+        <li><b>Linux on X11, borderless, with screens of different scale:</b> the picture can be larger than the screen needs.</li>
+        <li><b>No sound with a PS5 controller plugged in by USB:</b> the system may have made the controller its sound output. Choose your speakers or headphones in the system's sound menu.</li>
+        <li><b>If the disc image can't be read for more than about 10 seconds,</b> the game stops with its disc message, for example when the drive is unplugged or another program keeps the image locked. Close the game, make sure the image is there and free, and start again from your last save.</li>
+        <li><b>If the disk is full,</b> a save can fail without the game saying so. The log has a line about it.</li>
+        <li><b>On Direct3D 12,</b> particle effects are still built the first time they appear.</li>
+        <li><b>Not code-signed yet</b>, so Windows may warn about Unchained on the first run, or block it.</li>
         <li><b>On a Mac, it isn't notarised yet</b>, so the first time macOS asks you to allow it under System Settings, Privacy &amp; Security. Intel Macs aren't supported.</li>
       </ul>
       <p class="fine">Found something else? Please <a href="https://github.com/devall96/Unchained/issues/new/choose">report it</a>.</p>
@@ -613,7 +618,7 @@
       <div class="tl"><div class="when">DEC</div><h3>The Mac port</h3><p>A native Apple Silicon build: the Xbox's memory on 16 KB pages, the game's code built and linked on the player's Mac with its own clang, the Vulkan renderer on MoltenVK, and a Mac app for RecompLauncher.</p></div>
     </div>
     <div class="frame dim"><div class="tab">How it's tested</div><div class="box"><div class="in">
-      <p>Every release is run on screen. Frames are captured from the renderer itself and compared with footage of the original. Performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.</p>
+      <p>Every release is run on screen. Frames can be captured from the renderer itself and compared with footage of the original. Performance is judged by frame times (1% lows, hitches, pacing), not by an average alone. The automated tests can replay scripted and recorded play sessions on Windows (Vulkan and Direct3D 12) and on Linux (Vulkan). Not every release gets every test on every system.</p>
       <p>The bar for features comes from the projects devall96 contributes to: what a good PC recomp release should have, applied to an original Xbox game from 2003.</p>
     </div></div></div>
   </section>
@@ -625,7 +630,7 @@
     <details><summary>Is this an emulator?</summary><p>No. The game's Xbox code is translated ahead of time into native code for your PC. A runtime stands in for the console's system, sound and graphics, but nothing interprets the game's code while you play.</p></details>
     <details><summary>Why does the first start take a while?</summary><p>That's the game's code being built for your PC, once, with the compiler that comes with Unchained (about 10 to 40 seconds). Later starts go straight into the game. The first time each scene is drawn its shaders are made too; from the second start they're kept.</p></details>
     <details><summary>Some rooms look darker and greener than I remember.</summary><p>That's the original Xbox version's own lighting: the levels ask for it, and Xbox footage shows the same. The PS2 version lights characters more brightly, which is where the brighter memory usually comes from. An optional brighter look is on the roadmap.</p></details>
-    <details><summary>Can I play with keyboard and mouse?</summary><p>Not yet. Release 0.1 is played with a controller; full keyboard and mouse play is on the roadmap.</p></details>
+    <details><summary>Can I play with keyboard and mouse?</summary><p>Not yet. Unchained is played with a controller; full keyboard and mouse play is on the roadmap.</p></details>
     <details><summary>Where are my saves?</summary><p>On a virtual Xbox hard disk in Unchained's data folder (beside the program on Windows, <code>~/.local/share/Unchained</code> on Linux). Each start copies them to <code>save backups</code> first and keeps the last five.</p></details>
     <details><summary>Does it go online?</summary><p>No. Unchained has no accounts, no telemetry and no update checks.</p></details>
     <details><summary>Something broke. What do you need?</summary><p>A <a href="https://github.com/devall96/Unchained/issues/new/choose">bug report</a> with your system and GPU, where it happened, a screenshot (F12) and the newest log from the <code>logs</code> folder. For a crash, also the newest file in <code>CrashDumps</code>.</p></details>

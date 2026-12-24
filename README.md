@@ -18,7 +18,7 @@
 > **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and tests it, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
 
 > [!WARNING]
-> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too, where devall96 has played by hand for about 20 minutes; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on AMD desktops, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
+> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too, where devall96 has played by hand on a Mac for about 20 minutes (not necessarily this version); the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on AMD desktops, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
 >
 > **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. Between the holidays and dental work, the playing part has just had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)
 
@@ -31,7 +31,7 @@ Unchained is made and tested on a handful of computers: desktops and a laptop wi
 
 - **Intel Arc** and other **integrated graphics** (AMD and newer Intel).
 - **Steam Deck** and other PC handhelds (ROG Ally, Legion Go…). The Linux release *should* run on a Deck (see [Steam Deck](#steam-deck)), but nobody has tried it.
-- **Linux on any other PC**, and **other Linux distros and desktops** (the AppImage has only been played on Ubuntu 26.04, and has reached the title screen in Ubuntu 24.04, Fedora and Arch containers, all on the same PC).
+- **Linux on other hardware** (so far only desktops with AMD graphics), and **other Linux distros and desktops** (the AppImage has only been played on Ubuntu 26.04, and has reached the title screen in Ubuntu 24.04, Fedora and Arch containers).
 - **Older or slower PCs**, and more laptops.
 - **Other Macs**: M1, M2 and M3 chips, Pro and Max models, macOS 14 and 15. Only one MacBook Air M4 (macOS 27) so far.
 - **Controllers** other than an Xbox pad or a DualSense: DualShock 4, Switch Pro, 8BitDo and more generic pads (since 0.1.3 Unchained reads generic DirectInput pads, and one has been reported working so far).
@@ -74,7 +74,7 @@ The Configuration app, which sets the game up from your own copy and holds every
 
 ## Where it's at
 
-Unchained started on **Sunday 15 November 2026** from the recompiler's game template. Two days later, on 17 November, version 0.1 played the opening levels with sound, saves and controls on Windows and Linux. 0.1.3 (1 December) added RecompLauncher support, kept Linux saves and settings in RecompLauncher's own data folder and made generic controllers work. 0.1.4 (8 December) smoothed frame pacing, accepted extract-xiso disc images, and brought a native Mac version for Apple Silicon. It's now on **0.1.5**, which fixes two ways loading could stop, most menus on wide screens, and older saves in RecompLauncher on Linux. The opening levels are still the only part played through, and about two thirds of the PC features on its list are in.
+Unchained started on **Sunday 15 November 2026** from the recompiler's game template. Two days later, on 17 November, version 0.1 played the opening levels with sound, saves and controls on Windows and Linux. 0.1.3 (1 December) added RecompLauncher support, kept Linux saves and settings in RecompLauncher's own data folder and made generic controllers work. 0.1.4 (8 December) smoothed frame pacing, accepted extract-xiso disc images, and brought a native Mac version for Apple Silicon. It's now on **0.1.5**, which fixes three ways loading could stop, most menus on wide screens, and older saves in RecompLauncher on Linux. The opening levels are still the only part played through, and about two thirds of the PC features on its list are in.
 
 PC features from [docs/TODO.md](docs/TODO.md) (started items count half; the full status is in [docs/STATUS.md](docs/STATUS.md)):
 
@@ -192,7 +192,7 @@ If your system has no FUSE, run it with `APPIMAGE_EXTRACT_AND_RUN=1`. Without a 
 
 **Needs:** a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer. Nothing else to install: the compiler and the Vulkan driver (MoltenVK) come inside the app.
 
-1. Download **`unchained-0.1.5-macos-arm64.zip`** (56 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest), open it and move **Unchained.app** to Applications.
+1. Download **`unchained-0.1.5-macos-arm64.zip`** (58 MB) from the [latest release](https://github.com/devall96/Unchained/releases/latest), open it and move **Unchained.app** to Applications.
 2. **About the Mac warning:** Unchained isn't signed with an Apple developer account, so the first time macOS won't open it. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
 3. Choose your disc image or game folder in the Configuration app, then press **PLAY**, as on Windows. Hold **Option** while opening Unchained to get the Configuration app again.
 
@@ -239,7 +239,12 @@ A handheld preset (30/40/45/60 fps targets at the screen's own size) and a built
 - **The title screen in widescreen** shows a white strip at each side, past the edge of its sky.
 - **The very first start** compiles shaders as it goes, so the first loading-screen cuts hitch once; from the second start on they're gone.
 - **The picture is darker and greener in some rooms than you may remember.** That's the original Xbox version's own lighting: the levels ask for it, and Xbox footage shows the same. The PS2 version lights characters more brightly, which is where the brighter memory usually comes from. An optional brighter look is on the roadmap.
-- **Not code-signed** yet on Windows, so SmartScreen shows a warning on first run.
+- **Linux on X11, borderless, with screens of different scale:** the picture can be larger than the screen needs.
+- **No sound with a PS5 controller plugged in by USB:** the system may have made the controller its sound output. Choose your speakers or headphones in the system's sound menu.
+- **If the disc image can't be read for more than about 10 seconds,** the game stops with its disc message, for example when the drive is unplugged or another program keeps the image locked. Close the game, make sure the image is there and free, and start again from your last save.
+- **If the disk is full,** a save can fail without the game saying so. The log has a line about it.
+- **On Direct3D 12,** particle effects are still built the first time they appear.
+- **Not code-signed** yet on Windows, so Windows may warn about Unchained on the first run, or block it.
 - **Not notarised** yet on macOS, so the first time it has to be allowed in System Settings → Privacy & Security. Intel Macs aren't supported.
 
 ## Roadmap
@@ -296,7 +301,7 @@ It started with a question in early November: could *Whiplash* get a proper PC p
 
 In numbers: about 120 commits in Unchained and 65 in its runtime, about 15,000 lines added to the runtime (the push buffer interpreter, the fixes and the Vulkan renderer) and about 5,000 in Unchained's own code, plus about 140 functions named by hand.
 
-**Testing** is done the way players see it: every release is run on screen, frames are captured from the renderer itself and compared against reference footage of the original, and performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.
+**Testing** is done the way players see it: every release is run on screen, and frames can be captured from the renderer itself and compared against reference footage of the original. Performance is judged by frame times (1% lows, hitches, pacing), not by an average alone. The automated tests can replay scripted and recorded play sessions on Windows (Vulkan and Direct3D 12) and on Linux (Vulkan). Not every release gets every test on every system.
 
 The bar for features comes from the projects I contribute to: what a good PC recomp release should have, applied to an original Xbox game from 2003.
 
@@ -320,7 +325,7 @@ The game's code is never in this repository: the build recompiles your own `defa
 
 ## Who did what
 
-- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and testing, with a recorded play session that every automated test still replays.
+- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and testing, with a recorded play session that the automated tests still replay.
 - **Claude** (Anthropic), through Claude Code: Unchained's code, the push buffer interpreter and the other runtime changes, the Vulkan renderer and the Linux port, the tests, the Configuration app and its art, and the documentation.
 
 ## Credits
