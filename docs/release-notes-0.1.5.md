@@ -30,8 +30,8 @@ With the files attached here, by scripted input. Nobody played this version with
 
 - **Linux (AMD, Vulkan):** the AppImage set itself up from a disc image and reached the profile screen. With an existing profile it went into the first level, saved from the pause menu, and loaded that save after a restart. In RecompLauncher it was updated from 0.1, 0.1.1 and 0.1.4, uninstalled with its saves kept, installed again and the saves restored: none was lost (made-up save sets). Speed against 0.1.4, one round at one spot in the first level: no slowdown found on average.
 - **macOS (MacBook Air M4):** setup, a new game, saving, and loading after a restart. A save made by 0.1.4 loads.
-- **Windows:** [OPEN: result of the Windows laptop]
-- **The loading fixes** were tested on Linux and macOS with builds of the same code. The disc image was made unreadable on purpose: after 3 seconds the game went on, after 30 seconds it stopped with its own disc message. The stuck sound device was tried on Linux only.
+- **Windows:** the installer ran silently and set the game up from a disc image. The first level and most pause menu pages were seen with Vulkan and with Direct3D 12. A save made with one loaded with the other after a restart. Installing over 0.1.4 kept saves and settings, and so did uninstalling. The portable zip starts in its own folder. Not tried: the installer's own pages and starting as administrator.
+- **The loading fixes:** the disc image was made unreadable on purpose. After 3 seconds the game went on (Windows with this release, Linux and macOS with builds of the same code); after 30 seconds it stopped with its own disc message (Linux and macOS). The stuck sound device was tried on Linux only.
 - **The menus** were compared, with builds of the same code, with 0.1.4 on macOS, and with the code before the fix on Linux, in 16:9, 21:9 and 4:3. The tutorial, level end, game over and loading pages were not looked at.
 - The Windows and Linux files were built by GitHub. The Mac file was built on a Mac of ours from the same source, because GitHub had no Mac free.
 
