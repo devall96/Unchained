@@ -26,7 +26,7 @@ Unchained isn't code-signed yet, so Windows SmartScreen may warn on the first ru
 
 ## How it was tested
 
-With the files attached here, by scripted input. Nobody played this version with a controller in hand or listened to it.
+With the files attached here, by scripted input. The Linux AppImage was also played by hand for about 14 minutes, on an AMD PC: it was saved in that time, the log has no errors, and the player said it feels fine. The Windows and Mac versions were not played by hand.
 
 - **Linux (AMD, Vulkan):** the AppImage set itself up from a disc image and reached the profile screen. With an existing profile it went into the first level, saved from the pause menu, and loaded that save after a restart. In RecompLauncher it was updated from 0.1, 0.1.1 and 0.1.4, uninstalled with its saves kept, installed again and the saves restored: none was lost (made-up save sets). Speed against 0.1.4, one round at one spot in the first level: no slowdown found on average.
 - **macOS (MacBook Air M4):** setup, a new game, saving, and loading after a restart. A save made by 0.1.4 loads.
