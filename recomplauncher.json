@@ -38,7 +38,8 @@
     "{install}/usr/bin/hdd/E/UDATA",
     "{install}/usr/bin/settings.toml",
     "{data}/hdd/E/UDATA",
-    "{data}/settings.toml"
+    "{data}/settings.toml",
+    "{data}/.copied-from-program-folder"
   ],
   "folders": {
     "data": [
