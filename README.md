@@ -18,7 +18,7 @@
 > **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and plays every build, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
 
 > [!WARNING]
-> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on one AMD desktop, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
+> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too; the rest of the game hasn't been played through on Unchained yet. A full playthrough by hand, from start to finish, is planned for after the holidays, by devall96 and a few other testers. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on one AMD desktop, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
 
 > [!NOTE]
 > **Not official.** Unchained is a fan project. It isn't made by, affiliated with or endorsed by Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft, or by the authors of the recompiler it's built on. Please [open an issue here](https://github.com/devall96/Unchained/issues) for Unchained problems.
@@ -230,7 +230,7 @@ A handheld preset (30/40/45/60 fps targets at the screen's own size) and a built
 - **Spoken dialogue:** many of the partner character's lines don't play yet (the main character's voice, the sound effects and the music do). The first sure example is the fire machine scene in the training lab.
 - **Light beams flicker:** the beams wall lamps throw straight up vanish and come back at some distances in the lab. The investigation so far is written up in [docs/LIGHT_BEAM_FLICKER.md](docs/LIGHT_BEAM_FLICKER.md), for anyone who wants to pick it up.
 - **Hyper mode** shows no trail effect yet (the game goes into hyper mode correctly).
-- **Only the opening levels** have been played through. Later levels are untested.
+- **Only the opening levels** have been played through. Later levels are untested. A full playthrough by hand, from start to finish, is planned for after the holidays, by devall96 and a few other testers.
 - **Controller only for now.** Keyboard and mouse play is on the [roadmap](#roadmap).
 - **Above 60 fps** is only checked in the intro and menus, so the cap stays at 60 by default.
 - **Draw distance** doesn't reach the gameplay camera with the widened view yet (it does at 4:3).
