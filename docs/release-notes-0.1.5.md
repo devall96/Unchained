@@ -38,8 +38,8 @@ Thanks to the players who reported problems through RecompLauncher, and to those
 > [!NOTE]
 > **It's been tested, but if you run into any issues, please [report them](https://github.com/devall96/Unchained/issues) and I'll look into it.**
 >
-> **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. Between the holidays and dental work, the playing part has just had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish.
+> **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. I play every build, but between the holidays and dental work, playing it all the way through has had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish.
 >
 > I'm still here maintaining all I can! The recomp scene changes and evolves so fast, and I'm just one person doing my best to keep up lol
 
-*Unchained is a fan project, not affiliated with Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft. Made with AI: written by Claude (Anthropic) through Claude Code, directed and tested by devall96.*
+*Unchained is a fan project, not affiliated with Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft. Made with AI: written by Claude (Anthropic) through Claude Code, directed and played by devall96.*
