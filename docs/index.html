@@ -313,8 +313,8 @@
       <p>You need your own copy of <i>Whiplash</i> for the original Xbox (USA): a disc image made from your disc, or its files copied off it. The game's code is rebuilt on your PC, from your copy, the first time you start it. Please never share or ask for game files in the project's issues.</p>
     </div></div></div>
     <div class="frame"><div class="tab">Made with AI</div><div class="box"><div class="in">
-      <h3>Written by Claude, directed and played by a human.</h3>
-      <p>Every line of Unchained's code, the tests, the art and this page were written by Claude, Anthropic's AI, through Claude Code. <a href="https://github.com/devall96">devall96</a> came up with it, makes the decisions and plays every build, but no human reviews the code line by line. You run it at your own risk.</p>
+      <h3>Written by Claude, directed and tested by a human.</h3>
+      <p>Every line of Unchained's code, the tests, the art and this page were written by Claude, Anthropic's AI, through Claude Code. <a href="https://github.com/devall96">devall96</a> came up with it, directs it and tests it, but no human reviews the code line by line. You run it at your own risk.</p>
     </div></div></div>
     <div class="frame dim"><div class="tab">Early: 0.1</div><div class="box"><div class="in">
       <h3>The opening levels play. The rest is unexplored.</h3>
@@ -329,16 +329,16 @@
 
   <!-- ===================================================== testers -->
   <section id="testers">
-    <div class="sec-head"><h2 class="word">Testers wanted</h2><p>ONE PC SO FAR. YOURS WOULD MAKE TWO.</p></div>
-    <p class="intro">Everything so far has run on exactly one computer: an AMD Ryzen 7 7800X3D with a Radeon RX 9070 XT, on Windows 11 and Ubuntu 26.04, plus a MacBook Air M4 for macOS. That says very little about how Unchained does on yours. If you own the game and have an evening, a report, even "it worked fine", would help a great deal.</p>
+    <div class="sec-head"><h2 class="word">Testers wanted</h2><p>A HANDFUL OF COMPUTERS SO FAR. YOURS WOULD HELP.</p></div>
+    <p class="intro">Our own tests run on a handful of computers: desktops and a laptop with AMD graphics, on Windows 11 and Ubuntu 26.04, plus a MacBook Air M4 for macOS. That says very little about how Unchained does on yours. If you own the game and have an evening, a report, even "it worked fine", would help a great deal.</p>
     <div class="grid">
-      <div class="frame"><div class="tab">Never tested on</div><div class="box"><div class="in">
+      <div class="frame"><div class="tab">Reports wanted</div><div class="box"><div class="in">
         <ul class="ticks">
-          <li><b>NVIDIA graphics</b>, any generation, and <b>Intel</b> Arc or integrated graphics. The Vulkan renderer has only met AMD's drivers.</li>
+          <li><b>NVIDIA graphics</b>, any generation, and <b>Intel</b> Arc or integrated graphics. Players report it running on some; our own PCs all have AMD.</li>
           <li><b>Steam Deck</b> and other PC handhelds (ROG Ally, Legion Go). It should work; nobody has tried.</li>
-          <li><b>Laptops</b>, older or slower PCs, and Linux distros and desktops beyond Ubuntu.</li>
+          <li><b>More laptops</b>, older or slower PCs, and Linux distros and desktops beyond Ubuntu.</li>
           <li><b>Other Macs</b>: M1, M2 and M3 chips, Pro and Max models, macOS 14 and 15. Only one MacBook Air M4 so far.</li>
-          <li><b>Controllers</b> other than an Xbox pad: DualSense, DualShock 4, Switch Pro, 8BitDo, generic pads.</li>
+          <li><b>Controllers</b> other than an Xbox pad or a DualSense: DualShock 4, Switch Pro, 8BitDo, generic pads.</li>
           <li><b>Ultrawide</b> (21:9, 32:9) and <b>16:10</b> screens, high refresh rates, G-Sync and FreeSync, several monitors.</li>
         </ul>
       </div></div></div>
@@ -456,7 +456,7 @@
         <tr><td>The rest of the game</td><td class="unk">Not played on Unchained yet. <a href="#testers">Help wanted</a>.</td></tr>
         <tr><td>Music and sound effects</td><td class="ok">Work</td></tr>
         <tr><td>Spoken dialogue</td><td class="warnc">Some of the partner character's lines don't play yet</td></tr>
-        <tr><td>Windows, Vulkan with D3D12 fallback</td><td class="ok">Tested on one AMD PC</td></tr>
+        <tr><td>Windows, Vulkan with D3D12 fallback</td><td class="ok">Tested on PCs with AMD graphics</td></tr>
         <tr><td>Linux AppImage</td><td class="ok">Tested on Ubuntu 26.04; reaches the title on Ubuntu 24.04, Fedora and Arch</td></tr>
         <tr><td>Steam Deck</td><td class="unk">Should work, untested</td></tr>
         <tr><td>macOS (Apple Silicon)</td><td class="ok">Tested on a MacBook Air M4: first start, the opening and the lobby; 57 fps on average at 3420x2214, with drops</td></tr>
@@ -613,7 +613,7 @@
       <div class="tl"><div class="when">DEC</div><h3>The Mac port</h3><p>A native Apple Silicon build: the Xbox's memory on 16 KB pages, the game's code built and linked on the player's Mac with its own clang, the Vulkan renderer on MoltenVK, and a Mac app for RecompLauncher.</p></div>
     </div>
     <div class="frame dim"><div class="tab">How it's tested</div><div class="box"><div class="in">
-      <p>Every build is played on screen. Frames are captured from the renderer itself and compared with footage of the original. Performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.</p>
+      <p>Every release is run on screen. Frames are captured from the renderer itself and compared with footage of the original. Performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.</p>
       <p>The bar for features comes from the projects devall96 contributes to: what a good PC recomp release should have, applied to an original Xbox game from 2003.</p>
     </div></div></div>
   </section>
@@ -640,7 +640,7 @@
       </div>
       <div>
         <h4>WHO DID WHAT</h4>
-        <p><a href="https://github.com/devall96">devall96</a>: the idea, the direction, every decision and playing every build.</p>
+        <p><a href="https://github.com/devall96">devall96</a>: the idea, the direction, every decision and testing.</p>
         <p>Claude (Anthropic), through Claude Code: the code, the runtime changes, the Vulkan renderer and Linux port, the tests, the art and this page.</p>
       </div>
       <div>

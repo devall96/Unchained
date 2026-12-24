@@ -15,10 +15,10 @@
 > **No game files are included, and none ever will be**: not in the code, the releases, the issues or the wiki. Unchained is made to be used with your own, legally obtained copy of *Whiplash* for the original Xbox (USA): its disc image or its extracted files. The game's code is recompiled on your PC, from your copy, the first time you start it. Please don't post disc images, game files, texture dumps or anything taken from them here.
 
 > [!IMPORTANT]
-> **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and plays every build, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
+> **Made with AI.** Every line of Unchained's own code, its changes to the recompiler's runtime, the tests, the art and this page were written or made by Claude, Anthropic's AI, through Claude Code. A human, [devall96](https://github.com/devall96), came up with the idea, directs it and tests it, but no human reviews the code line by line. [Who did what](#who-did-what) has the details. If you don't want to run code written that way, don't run this. As with anything on the internet, you run it at your own risk.
 
 > [!WARNING]
-> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too, where devall96 has played by hand for about 20 minutes; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on one AMD desktop, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
+> **Early: version 0.1.5.** The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too, where devall96 has played by hand for about 20 minutes; the rest of the game hasn't been played through on Unchained yet. Players have reported it running on Windows PCs with NVIDIA graphics (from a GTX 1650 Ti to an RTX 5090) and on a laptop with Intel graphics, but Linux has only been played on AMD desktops, macOS on one MacBook Air M4, and nobody has tried a Steam Deck yet. That's why [testers are still wanted](#-testers-wanted). Keep a copy of saves you care about (Unchained also backs them up by itself at every start).
 >
 > **Believe it or not, I made this so I could play it!** That's the reason behind nearly all of my projects: I want to play these games myself, in a nicer way than I could before. Between the holidays and dental work, the playing part has just had to wait a little. After the holidays, a few other testers and I plan to play it by hand, from start to finish. (devall96)
 
@@ -27,7 +27,7 @@
 
 ## 🧪 Testers wanted
 
-Unchained is made and tested on one computer: an AMD Ryzen 7 7800X3D with a Radeon RX 9070 XT, on Windows 11 and on Ubuntu 26.04, and the Mac version on a MacBook Air M4. Since the first release, players have sent reports through [RecompLauncher](https://recomplauncher.com/game/unchained) from Windows PCs with NVIDIA graphics (GTX 1650 Ti, RTX 2080, 3060, 3080, 4070 Ti, 5060 Ti and 5090) and from a laptop with Intel HD 620 graphics. Thank you! Most say it plays great; one sees small graphical hiccups now and then, one sees some jitter when looking around on the Intel laptop, and one can't get the first-start build to finish yet. If you own the game and have an evening, you'd still help a lot. Hardware nobody has reported on yet:
+Unchained is made and tested on a handful of computers: desktops and a laptop with AMD graphics, on Windows 11 and on Ubuntu 26.04, and a MacBook Air M4 for the Mac version. Since the first release, players have sent reports through [RecompLauncher](https://recomplauncher.com/game/unchained) from Windows PCs with NVIDIA graphics (GTX 1650 Ti, RTX 2080, 3060, 3080, 4070 Ti, 5060 Ti and 5090) and from a laptop with Intel HD 620 graphics. Thank you! Most say it plays great; one sees small graphical hiccups now and then, one sees some jitter when looking around on the Intel laptop, and one can't get the first-start build to finish yet. If you own the game and have an evening, you'd still help a lot. Hardware nobody has reported on yet:
 
 - **Intel Arc** and other **integrated graphics** (AMD and newer Intel).
 - **Steam Deck** and other PC handhelds (ROG Ally, Legion Go…). The Linux release *should* run on a Deck (see [Steam Deck](#steam-deck)), but nobody has tried it.
@@ -96,7 +96,7 @@ PC features from [docs/TODO.md](docs/TODO.md) (started items count half; the ful
 | The rest of the game | ❓ Not played on Unchained yet: [please help](#-testers-wanted) |
 | Music and sound effects | ✅ Work |
 | Spoken dialogue | ⚠️ Some lines don't play yet (see [Known issues](#known-issues)) |
-| Windows (Vulkan, with Direct3D 12 as the fallback) | ✅ Tested on one AMD PC; players report it on NVIDIA (GTX 1650 Ti to RTX 5090) and Intel HD 620 |
+| Windows (Vulkan, with Direct3D 12 as the fallback) | ✅ Tested on PCs with AMD graphics; players report it on NVIDIA (GTX 1650 Ti to RTX 5090) and Intel HD 620 |
 | Linux (one AppImage, Vulkan) | ✅ Tested on Ubuntu 26.04; reaches the title in Ubuntu 24.04, Fedora and Arch containers |
 | Steam Deck | ❓ Should work, untested |
 | macOS (Apple Silicon, Vulkan through MoltenVK) | ✅ Tested on a MacBook Air M4: first start, the opening and the lobby; 57 fps on average at 3420x2214, with drops |
@@ -296,7 +296,7 @@ It started with a question in early November: could *Whiplash* get a proper PC p
 
 In numbers: about 120 commits in Unchained and 65 in its runtime, about 15,000 lines added to the runtime (the push buffer interpreter, the fixes and the Vulkan renderer) and about 5,000 in Unchained's own code, plus about 140 functions named by hand.
 
-**Testing** is done the way players see it: every build is played on screen, frames are captured from the renderer itself and compared against reference footage of the original, and performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.
+**Testing** is done the way players see it: every release is run on screen, frames are captured from the renderer itself and compared against reference footage of the original, and performance is measured frame by frame (1% and 0.1% lows, hitches, stutter, pacing), never by an average fps. An automated suite replays scripted and recorded play sessions on both systems and both renderers.
 
 The bar for features comes from the projects I contribute to: what a good PC recomp release should have, applied to an original Xbox game from 2003.
 
@@ -320,7 +320,7 @@ The game's code is never in this repository: the build recompiles your own `defa
 
 ## Who did what
 
-- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and playing every build, with a recorded play session that every automated test still replays.
+- **[devall96](https://github.com/devall96)**: the idea, the direction, every decision, and testing, with a recorded play session that every automated test still replays.
 - **Claude** (Anthropic), through Claude Code: Unchained's code, the push buffer interpreter and the other runtime changes, the Vulkan renderer and the Linux port, the tests, the Configuration app and its art, and the documentation.
 
 ## Credits

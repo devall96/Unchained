@@ -42,4 +42,4 @@ Thanks to the players who reported problems through RecompLauncher, and to those
 >
 > I'm still here maintaining all I can! The recomp scene changes and evolves so fast, and I'm just one person doing my best to keep up lol
 
-*Unchained is a fan project, not affiliated with Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft. Made with AI: written by Claude (Anthropic) through Claude Code, directed and played by devall96.*
+*Unchained is a fan project, not affiliated with Crystal Dynamics, Eidos, Square Enix, Embracer Group or Microsoft. Made with AI: written by Claude (Anthropic) through Claude Code, directed and tested by devall96.*
