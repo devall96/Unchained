@@ -1,7 +1,5 @@
 **Unchained 0.1.5**: fixes for loading, menus on wide screens, windows and older saves.
 
-> **Test build, not released yet.** These notes are finished before a release, with what the tests of these files show.
-
 > **Bring your own copy.** No game files are included. You need your own *Whiplash* for the original Xbox (USA), as a disc image or its extracted files. The game's code is built on your PC from your copy the first time you start it.
 
 ## Downloads
@@ -28,13 +26,14 @@ Unchained isn't code-signed yet, so Windows SmartScreen may warn on the first ru
 
 ## How it was tested
 
-So far with builds of the same code made outside GitHub, not with these files.
+With the files attached here, by scripted input. Nobody played this version with a controller in hand or listened to it.
 
-- **Linux (AMD, Vulkan):** the disc image was made unreadable on purpose. After 3 seconds the game went on; after 30 seconds it stopped with its own disc message. The menu pages were compared with the version before in 16:9, 21:9 and 4:3. Updates from 0.1, 0.1.1 and 0.1.4, uninstall and restore were run in RecompLauncher with made-up saves.
-- **Windows:** these fixes haven't been run on Windows yet.
-- **macOS:** an earlier build of this version ran through setup, the first level, saving and loading.
-- Speed on Linux: no slowdown above about 1% found.
-- The tutorial, level end, game over and loading pages were not looked at.
+- **Linux (AMD, Vulkan):** the AppImage set itself up from a disc image and reached the profile screen. With an existing profile it went into the first level, saved from the pause menu, and loaded that save after a restart. In RecompLauncher it was updated from 0.1, 0.1.1 and 0.1.4, uninstalled with its saves kept, installed again and the saves restored: none was lost (made-up save sets). Speed against 0.1.4, one round at one spot in the first level: no slowdown found on average.
+- **macOS (MacBook Air M4):** setup, a new game, saving, and loading after a restart. A save made by 0.1.4 loads.
+- **Windows:** [OPEN: result of the Windows laptop]
+- **The loading fixes** were tested on Linux and macOS with builds of the same code. The disc image was made unreadable on purpose: after 3 seconds the game went on, after 30 seconds it stopped with its own disc message. The stuck sound device was tried on Linux only.
+- **The menus** were compared, with builds of the same code, with 0.1.4 on macOS, and with the code before the fix on Linux, in 16:9, 21:9 and 4:3. The tutorial, level end, game over and loading pages were not looked at.
+- The Windows and Linux files were built by GitHub. The Mac file was built on a Mac of ours from the same source, because GitHub had no Mac free.
 
 ## Known issues
 

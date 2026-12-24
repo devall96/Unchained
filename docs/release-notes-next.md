@@ -2,6 +2,4 @@
 
 ## What's new
 
-- **Linux: closing the window, a key press or the game window's opening could be lost** while a controller was being read. Fixed.
-- **If the picture stands still, the log now says what the game was waiting for.** A player on Windows reported freezes while loading; we couldn't make them happen, so they aren't fixed yet. If it happens to you, please send the log: after 5 and 30 seconds without a new picture it lists what the game was doing.
-- **Linux, RecompLauncher: older saves that were never copied stay in use.** 0.1.2, 0.1.3 and 0.1.4 copied saves from 0.1 and 0.1.1 into the launcher's data folder for the game (`recompdata`); this release copies nothing. If your saves are only in the older place, `usr/bin` inside the game's folder, Unchained goes on using them there. If both places have saves, it uses the ones in `recompdata`. When it can't be sure that those are your newest, it tells you once and names both folders. Nothing is moved, changed or deleted. Before you uninstall the game in RecompLauncher, copy `usr/bin` somewhere safe if there are saves in it. A set of saves is more than `hdd`: `hdd2` and so on, `profiles` and `settings.toml` belong to it, and so does a save folder you chose yourself. Saves from the AppImage started by itself (in `~/.local/share/Unchained`) aren't used under RecompLauncher, as before; the game now says so. Nothing changes on Windows, on macOS or for the AppImage by itself.
+Nothing yet: everything up to 0.1.5 is in [its own notes](release-notes-0.1.5.md).
